@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task 4 – Mobile-Friendly Website Using CSS Media Queries
 
 A responsive landing page built with HTML, CSS media queries, and a small amount of JavaScript for the mobile navigation menu.
@@ -25,3 +26,6 @@ A responsive landing page built with HTML, CSS media queries, and a small amount
 
 ## Suggested testing
 Test at 1440px, 1024px, 768px, 390px, and 320px widths. Confirm that the navigation works, cards stack, text remains readable, and no horizontal scrolling appears.
+=======
+# ElevateLabs-Task4
+>>>>>>> d3ec1cee97ef276c42fcfb5dc8d6304f5fb1a805
